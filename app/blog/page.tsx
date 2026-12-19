@@ -182,6 +182,12 @@ export default function BlogIndex() {
           </div>
         </div>
       </div>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+        '@context':'https://schema.org', '@type':'CollectionPage', url:'https://www.fannielectricuae.com/blog', inLanguage:'ar-AE',
+        mainEntity:{'@type':'ItemList', itemListElement:posts.map((entry,index)=>({
+          '@type':'ListItem', position:index+1, name:entry.title, url:'https://www.fannielectricuae.com/blog/'+entry.slug
+        }))}
+      }).replace(/</g, '\\u003c') }} />
     </>
   );
 }

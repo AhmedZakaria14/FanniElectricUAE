@@ -281,6 +281,8 @@ export default function ElectricianInAjman() {
 
         </div>
       </div>
-    </>
+    
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.fannielectricuae.com/"},{"@type":"ListItem","position":2,"name":"فني كهرباء في عجمان","item":"https://www.fannielectricuae.com/electrician-in-ajman"}]},{"@type":"Service","name":"فني كهرباء في عجمان","url":"https://www.fannielectricuae.com/electrician-in-ajman","provider":{"@id":"https://www.fannielectricuae.com/#business"},"areaServed":"عجمان"}]}).replace(/</g, '\\u003c') }} />
+          </>
   );
 }

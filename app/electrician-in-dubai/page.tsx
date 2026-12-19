@@ -378,6 +378,8 @@ export default function ElectricianInDubai() {
 
         </div>
       </div>
-    </>
+    
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.fannielectricuae.com/"},{"@type":"ListItem","position":2,"name":"فني كهرباء في دبي","item":"https://www.fannielectricuae.com/electrician-in-dubai"}]},{"@type":"Service","name":"فني كهرباء في دبي","url":"https://www.fannielectricuae.com/electrician-in-dubai","provider":{"@id":"https://www.fannielectricuae.com/#business"},"areaServed":"دبي"}]}).replace(/</g, '\\u003c') }} />
+          </>
   );
 }

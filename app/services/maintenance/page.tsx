@@ -231,6 +231,8 @@ export default function MaintenanceService() {
         </div>
 
       </div>
-    </>
+    
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.fannielectricuae.com/"},{"@type":"ListItem","position":2,"name":"الصيانة الكهربائية الدورية","item":"https://www.fannielectricuae.com/services/maintenance"}]},{"@type":"Service","name":"الصيانة الكهربائية الدورية","url":"https://www.fannielectricuae.com/services/maintenance","provider":{"@id":"https://www.fannielectricuae.com/#business"},"areaServed":["دبي","الشارقة","عجمان"]}]}).replace(/</g, '\\u003c') }} />
+          </>
   );
 }

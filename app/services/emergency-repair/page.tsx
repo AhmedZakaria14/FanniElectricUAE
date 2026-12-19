@@ -362,6 +362,8 @@ export default function EmergencyRepairService() {
         </div>
 
       </div>
-    </>
+    
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.fannielectricuae.com/"},{"@type":"ListItem","position":2,"name":"إصلاح الأعطال الكهربائية الطارئة","item":"https://www.fannielectricuae.com/services/emergency-repair"}]}]}).replace(/</g, '\\u003c') }} />
+          </>
   );
 }

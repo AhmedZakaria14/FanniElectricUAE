@@ -234,6 +234,8 @@ export default function WiringService() {
         </div>
 
       </div>
-    </>
+    
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.fannielectricuae.com/"},{"@type":"ListItem","position":2,"name":"تمديدات الكهرباء وتأسيس المنازل","item":"https://www.fannielectricuae.com/services/wiring"}]},{"@type":"Service","name":"تمديدات الكهرباء وتأسيس المنازل","url":"https://www.fannielectricuae.com/services/wiring","provider":{"@id":"https://www.fannielectricuae.com/#business"},"areaServed":["دبي","الشارقة","عجمان"]}]}).replace(/</g, '\\u003c') }} />
+          </>
   );
 }

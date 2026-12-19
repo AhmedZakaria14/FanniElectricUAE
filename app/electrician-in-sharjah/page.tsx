@@ -261,6 +261,8 @@ export default function ElectricianInSharjah() {
 
         </div>
       </div>
-    </>
+    
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.fannielectricuae.com/"},{"@type":"ListItem","position":2,"name":"فني كهرباء في الشارقة","item":"https://www.fannielectricuae.com/electrician-in-sharjah"}]},{"@type":"Service","name":"فني كهرباء في الشارقة","url":"https://www.fannielectricuae.com/electrician-in-sharjah","provider":{"@id":"https://www.fannielectricuae.com/#business"},"areaServed":"الشارقة"}]}).replace(/</g, '\\u003c') }} />
+          </>
   );
 }
