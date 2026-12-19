@@ -15,11 +15,11 @@ const tajawal = Tajawal({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.fannielectricuae.com"),
   title: {
-    default: `فني كهرباء الإمارات | شركة صيانة وتأسيس كهرباء معتمدة`,
+    default: `فني كهرباء الإمارات | شركة صيانة وتأسيس كهرباء معتمدة | 0505001597`,
     template: "%s",
   },
   description:
-    "أفضل شركة صيانة كهرباء في الإمارات (دبي، الشارقة، عجمان). خدمات تأسيس، إصلاح أعطال، تركيب لوحات ذكية، وصيانة طوارئ 24/7 بواسطة فني كهرباء معتمد.",
+    "أفضل شركة صيانة كهرباء في الإمارات (دبي، الشارقة، عجمان). خدمات تأسيس، إصلاح أعطال، تركيب لوحات ذكية، وصيانة طوارئ 24/7 بواسطة فني كهرباء معتمد. اتصل على 0505001597.",
   icons: {
     icon: "/logo.png",
     shortcut: "/logo.png",
@@ -47,7 +47,7 @@ export default function RootLayout({
               image: "https://www.fannielectricuae.com/logo.png",
               "@id": "https://www.fannielectricuae.com/#business",
               url: "https://www.fannielectricuae.com/",
-              telephone: "+971569609087",
+              telephone: "+971505001597",
               priceRange: "$$",
               address: {
                 "@type": "PostalAddress",

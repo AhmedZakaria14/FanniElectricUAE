@@ -8,7 +8,7 @@ const schema = {
   "image": "https://www.fannielectricuae.com/logo.png",
   "priceRange": "$$",
   "description": " أفضل وأسرع خدمات الكهرباء المنزلية والتجارية في دبي، عجمان، والشارقة. فنيين خبراء وشغل يبيض الوجه!",
-  "telephone": "+971569609087",
+  "telephone": "+971505001597",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "دبي",
