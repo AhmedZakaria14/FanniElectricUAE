@@ -1,6 +1,5 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
-import Script from 'next/script';
 import { notFound } from 'next/navigation';
 import TableOfContents from '@/components/table-of-contents';
 import articles from '@/lib/new-articles.json';
@@ -9,6 +8,9 @@ type Article = {
   slug: string;
   title: string;
   description: string;
+  seoTitle?: string;
+  keywords?: string[];
+  published?: string;
   toc: { id: string; title: string }[];
   faq: { question: string; answer: string }[];
   html: string;
@@ -36,22 +38,23 @@ export async function generateMetadata({
   if (!article) return {};
 
   return {
-    title: article.title,
+    title: article.seoTitle ?? article.title,
     description: article.description,
-    keywords: [article.title.split('|')[0].trim(), 'فني كهرباء الامارات', 'كهربائي دبي', 'كهربائي الشارقة', 'كهربائي عجمان'],
+    keywords: article.keywords ?? [article.title.split('|')[0].trim(), 'فني كهرباء الامارات', 'كهربائي دبي', 'كهربائي الشارقة', 'كهربائي عجمان'],
     alternates: { canonical: `${siteUrl}/blog/${article.slug}` },
     robots: { index: true, follow: true },
     openGraph: {
       type: 'article',
       locale: 'ar_AE',
       url: `${siteUrl}/blog/${article.slug}`,
-      title: `${article.title}`,
+      title: article.seoTitle ?? article.title,
       description: article.description,
       siteName: 'فني كهرباء الامارات',
+      publishedTime: article.published,
     },
     twitter: {
       card: 'summary',
-      title: `${article.title}`,
+      title: article.seoTitle ?? article.title,
       description: article.description,
     },
   };
@@ -106,8 +109,8 @@ export default async function BlogPost({
     mainEntityOfPage: { '@type': 'WebPage', '@id': articleUrl },
     author: { '@type': 'Organization', name: 'فني كهرباء الامارات', url: siteUrl },
     publisher: { '@type': 'Organization', name: 'فني كهرباء الامارات', url: siteUrl },
-    datePublished: '2026-08-24',
-    dateModified: '2026-08-24',
+    datePublished: article.published ?? '2026-08-24',
+    dateModified: article.published ?? '2026-08-24',
     articleSection: 'نصائح وخدمات الكهرباء',
     about: ['خدمات الكهرباء المنزلية', 'إصلاح الأعطال الكهربائية', 'تمديدات الكهرباء'],
   };
@@ -133,17 +136,11 @@ export default async function BlogPost({
 
   return (
     <div className="bg-gray-50 min-h-screen py-12">
-      <Script id={`article-schema-${article.slug}`} type="application/ld+json">
-        {JSON.stringify(jsonLd)}
-      </Script>
+      <script id={`article-schema-${article.slug}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
       {faqLd && (
-        <Script id={`faq-schema-${article.slug}`} type="application/ld+json">
-          {JSON.stringify(faqLd)}
-        </Script>
+        <script id={`faq-schema-${article.slug}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd).replace(/</g, '\\u003c') }} />
       )}
-      <Script id={`breadcrumb-schema-${article.slug}`} type="application/ld+json">
-        {JSON.stringify(breadcrumbLd)}
-      </Script>
+      <script id={`breadcrumb-schema-${article.slug}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd).replace(/</g, '\\u003c') }} />
       <div className="max-w-4xl mx-auto px-4 w-full">
         <div className="mb-8">
           <Link href="/blog" className="inline-flex items-center text-amazon-orange hover:text-orange-600 transition-colors mb-4">

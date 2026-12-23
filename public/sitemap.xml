@@ -38,7 +38,7 @@
   <url>
     <loc>https://www.fannielectricuae.com/blog</loc>
     <priority>0.9</priority>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://www.fannielectricuae.com/blog/24h-electrician-dubai-sharjah-ajman</loc>
@@ -224,5 +224,10 @@
     <loc>https://www.fannielectricuae.com/blog/home-electrician-worker</loc>
     <priority>0.7</priority>
     <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fannielectricuae.com/blog/dubai-home-electrical-repair-services</loc>
+    <priority>0.7</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>

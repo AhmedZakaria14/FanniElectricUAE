@@ -138,9 +138,14 @@ const newPosts = articles.map((article) => ({
   title: article.title,
   slug: article.slug,
   excerpt: article.description,
+  published: "published" in article ? article.published : undefined,
 }));
 
-const posts = [...existingPosts,...newPosts];
+const posts = [
+  ...newPosts.filter((post) => post.published),
+  ...existingPosts,
+  ...newPosts.filter((post) => !post.published),
+];
 
 export default function BlogIndex() {
   return (
